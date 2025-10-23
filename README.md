@@ -81,11 +81,15 @@ As métricas estão disposta dentro das pasta `load-test`e `spike-test`.
 ```bash
 cd /pasta/raiz/do/projeto
 
-# Linux / MacOS
+# Linux 
 xdg-open reports/load-test/index.html
 xdg-open reports/spike-test/index.html
 
+# MacOS
+open reports/load-test/index.html
+open reports/spike-test/index.html
+
 # Windows
-xdg-open reports\load-test\index.html
-xdg-open reports\spike-test\index.html
+start "" reports\load-test\index.html
+start "" reports\spike-test\index.html
 ```
